@@ -28,7 +28,7 @@ const App = () => {
       setTyping(`${user.slice(0, 8)}... is typing`);
       setTimeout(() => setTyping(""), 2000);
     }); 
-    // ✅ FIX: missing closing parenthesis
+ 
 
     socket.on("languageUpdate", (newLanguage) => {
       setLanguage(newLanguage);
