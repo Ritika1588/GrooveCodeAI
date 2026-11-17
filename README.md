@@ -133,8 +133,6 @@ Open your browser and navigate to http://localhost:5000
 
 ## 📡 **API Example**
 
-
-
 POST /api/review
 
 
@@ -143,8 +141,6 @@ POST /api/review
 {
   "code": "function add(a, b) { return a + b }"
 }
-
-
 **Response:**
 
 {
@@ -160,30 +156,6 @@ POST /api/review
 🏆 Hackathons – Teams coding in sync with AI bug detection.
 
 💼 Enterprise Teams – AI-assisted code reviews for productivity.
-
-## 🌱 **Roadmap**
-
-📊 Session analytics & reports
-
-🌍 Multi-language AI support
-
-🔐 Role-based access control
-
-🧑‍🏫 AI mentor mode (explain code line-by-line)
-
-## 👥 **Contributions**
-
-We welcome contributions! 🚀
-
-Fork the repo
-
-Create a branch: git checkout -b feature/AmazingFeature
-
-Commit changes: git commit -m 'Add some AmazingFeature'
-
-Push to branch: git push origin feature/AmazingFeature
-
-Open a pull request 🎉
 
 ## 🙌 **Acknowledgements**
 
